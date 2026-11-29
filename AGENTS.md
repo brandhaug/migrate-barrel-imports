@@ -20,6 +20,7 @@ npm run prepare   # sets core.hooksPath to .githooks
 - Typecheck: `npm run typecheck` (`bun check`, no output files)
 - Run CLI: `npm start` or `node dist/index.js`
 - Test: `bun test` (CI uses `npm run test` = `bun test --isolate`)
+- Affected tests: after a change run `npm run test:changed` (uncommitted edits); before opening a PR run `npm run test:branch` (versus `origin/master`); run the full `npm run test` once before finishing
 - Lint: `npm run lint`; format: `npm run format`
 - Full check: `npm run validate` (lint + format:check + typecheck + test + dead-code)
 - Pre-commit hook (`.githooks/pre-commit`): `npx oxfmt --write && npx oxlint --fix --type-aware`
